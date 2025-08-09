@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Servlet Programs</title>
+</head>
+
+<body>
+    <h1>Simple Servlet Programs</h1>
+
+    <h2>Program 1: Username Greeting</h2>
+    <form action="GreetingServlet" method="post">
+        <p>
+            <label>Enter your username:</label><br>
+            <input type="text" name="username" required>
+        </p>
+        <p>
+            <input type="submit" value="Submit">
+        </p>
+    </form>
+
+    <hr>
+
+    <h2>Program 2: Background Color Changer</h2>
+    <form action="ColorServlet" method="post">
+        <p>
+            <label>Select background color:</label><br>
+            <input type="radio" name="color" value="red" id="red">
+            <label for="red">Red</label><br>
+
+            <input type="radio" name="color" value="blue" id="blue">
+            <label for="blue">Blue</label><br>
+
+            <input type="radio" name="color" value="green" id="green">
+            <label for="green">Green</label><br>
+
+            <input type="radio" name="color" value="yellow" id="yellow">
+            <label for="yellow">Yellow</label><br>
+
+            <input type="radio" name="color" value="pink" id="pink">
+            <label for="pink">Pink</label><br>
+        </p>
+        <p>
+            <input type="submit" value="Change Background">
+        </p>
+    </form>
+</body>
+
+</html>

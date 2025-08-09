@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Time-based Greeting</title>
+</head>
+
+<body>
+    <h1>Time-based Greeting Program</h1>
+    <h2>Program 11: Display greeting based on server access time</h2>
+
+    <form action="TimeGreetingServlet" method="post">
+        <p>
+            <label>Enter your name:</label><br>
+            <input type="text" name="name" required>
+        </p>
+        <p>
+            <input type="submit" value="Get Time-based Greeting">
+        </p>
+    </form>
+
+    <hr>
+    <p><strong>Note:</strong> This program will display different greetings based on the current server time:
+    <ul>
+        <li>Good Morning (5 AM - 12 PM)</li>
+        <li>Good Afternoon (12 PM - 5 PM)</li>
+        <li>Good Evening (5 PM - 9 PM)</li>
+        <li>Good Night (9 PM - 5 AM)</li>
+    </ul>
+    </p>
+</body>
+
+</html>

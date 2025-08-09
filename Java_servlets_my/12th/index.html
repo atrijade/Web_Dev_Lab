@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Cookie Management</title>
+</head>
+
+<body>
+    <h1>Cookie Management Program</h1>
+    <h2>Program 12: Create and display cookies</h2>
+
+    <h3>Create a Cookie</h3>
+    <form action="CookieServlet" method="post">
+        <p>
+            <label>Cookie Name:</label><br>
+            <input type="text" name="cookieName" required>
+        </p>
+        <p>
+            <label>Cookie Value:</label><br>
+            <input type="text" name="cookieValue" required>
+        </p>
+        <p>
+            <input type="submit" name="action" value="Create Cookie">
+        </p>
+    </form>
+
+    <hr>
+
+    <h3>Display All Cookies</h3>
+    <form action="CookieServlet" method="get">
+        <p>
+            <input type="submit" value="Display Cookies">
+        </p>
+    </form>
+
+    <hr>
+
+    <h3>Delete a Cookie</h3>
+    <form action="CookieServlet" method="post">
+        <p>
+            <label>Cookie Name to Delete:</label><br>
+            <input type="text" name="deleteCookieName" required>
+        </p>
+        <p>
+            <input type="submit" name="action" value="Delete Cookie">
+        </p>
+    </form>
+
+    <hr>
+    <p><strong>Note:</strong> This program demonstrates creating, displaying, and deleting cookies.</p>
+</body>
+
+</html>

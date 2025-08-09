@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Parameter Passing</title>
+</head>
+
+<body>
+    <h1>Parameter Passing Program</h1>
+    <h2>Program 15: Accept Username and Address and display webpage by passing parameters</h2>
+
+    <h3>User Information Form</h3>
+    <form action="ParameterServlet" method="post">
+        <p>
+            <label>Username:</label><br>
+            <input type="text" name="username" required>
+        </p>
+        <p>
+            <label>Full Name:</label><br>
+            <input type="text" name="fullname" required>
+        </p>
+        <p>
+            <label>Email:</label><br>
+            <input type="email" name="email" required>
+        </p>
+        <p>
+            <label>Street Address:</label><br>
+            <input type="text" name="street" required>
+        </p>
+        <p>
+            <label>City:</label><br>
+            <input type="text" name="city" required>
+        </p>
+        <p>
+            <label>State:</label><br>
+            <input type="text" name="state" required>
+        </p>
+        <p>
+            <label>ZIP Code:</label><br>
+            <input type="text" name="zipcode" required>
+        </p>
+        <p>
+            <label>Country:</label><br>
+            <input type="text" name="country" required>
+        </p>
+        <p>
+            <label>Phone Number:</label><br>
+            <input type="tel" name="phone">
+        </p>
+        <p>
+            <input type="submit" value="Submit Information">
+        </p>
+    </form>
+
+    <hr>
+
+    <h3>Test Parameter Passing via URL</h3>
+    <p>You can also test parameter passing by clicking the link below:</p>
+    <p>
+        <a
+            href="ParameterServlet?username=testuser&fullname=Test User&email=test@example.com&street=123 Main St&city=Anytown&state=CA&zipcode=12345&country=USA&phone=555-1234">
+            Test with Sample Parameters
+        </a>
+    </p>
+
+    <hr>
+    <p><strong>Note:</strong> This program demonstrates parameter passing through:</p>
+    <ul>
+        <li>HTML Form (POST method)</li>
+        <li>URL Query String (GET method)</li>
+        <li>Display of all received parameters</li>
+        <li>Parameter validation and processing</li>
+    </ul>
+</body>
+
+</html>

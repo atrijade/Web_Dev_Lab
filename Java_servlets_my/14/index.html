@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Server Information</title>
+</head>
+
+<body>
+    <h1>Server Information Program</h1>
+    <h2>Program 14: Request server information (Method, URI, Protocol, Remote Address)</h2>
+
+    <h3>Get Server Information</h3>
+    <form action="ServerInfoServlet" method="post">
+        <p>
+            <label>Enter your name (optional):</label><br>
+            <input type="text" name="userName">
+        </p>
+        <p>
+            <input type="submit" value="Get Server Info (POST)">
+        </p>
+    </form>
+
+    <hr>
+
+    <form action="ServerInfoServlet" method="get">
+        <p>
+            <input type="submit" value="Get Server Info (GET)">
+        </p>
+    </form>
+
+    <hr>
+
+    <h3>Test Different Request Methods</h3>
+    <p>Click the buttons above to see how different HTTP methods are handled and displayed.</p>
+
+    <hr>
+    <p><strong>Note:</strong> This program will display comprehensive server and request information including:</p>
+    <ul>
+        <li>Request Method (GET, POST, etc.)</li>
+        <li>Request URI</li>
+        <li>Protocol Version</li>
+        <li>Remote Address (Client IP)</li>
+        <li>Server Name and Port</li>
+        <li>Request Headers</li>
+        <li>Parameters</li>
+    </ul>
+</body>
+
+</html>

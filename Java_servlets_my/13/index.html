@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Session Management</title>
+</head>
+
+<body>
+    <h1>Session Management Program</h1>
+    <h2>Program 13: Create session and display session information</h2>
+
+    <h3>Create New Session</h3>
+    <form action="SessionServlet" method="post">
+        <p>
+            <label>Enter your name:</label><br>
+            <input type="text" name="userName" required>
+        </p>
+        <p>
+            <label>Enter your email:</label><br>
+            <input type="email" name="userEmail" required>
+        </p>
+        <p>
+            <input type="submit" name="action" value="Create Session">
+        </p>
+    </form>
+
+    <hr>
+
+    <h3>View Session Information</h3>
+    <form action="SessionServlet" method="get">
+        <p>
+            <input type="submit" value="View Session Info">
+        </p>
+    </form>
+
+    <hr>
+
+    <h3>Invalidate Session</h3>
+    <form action="SessionServlet" method="post">
+        <p>
+            <input type="submit" name="action" value="Invalidate Session">
+        </p>
+    </form>
+
+    <hr>
+    <p><strong>Note:</strong> This program demonstrates session creation, information display, and session management
+        including:</p>
+    <ul>
+        <li>Session ID</li>
+        <li>Creation Time</li>
+        <li>Last Accessed Time</li>
+        <li>Maximum Inactive Interval</li>
+        <li>Session Attributes</li>
+    </ul>
+</body>
+
+</html>
